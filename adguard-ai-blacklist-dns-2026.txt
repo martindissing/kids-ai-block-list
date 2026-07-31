@@ -1,0 +1,132 @@
+! AdGuard AI-blacklist til barn
+! Opdateret 2026-07-31
+! Format: AdGuard DNS-regler. Hver regel blokerer domænet og alle underdomæner.
+! Fjern sektioner, som barnet fortsat skal kunne bruge.
+
+! ============================================================
+! 1. ANBEFALET KERNEBLOKERING – chatbots, AI-søgning og AI-venner
+! ============================================================
+
+! OpenAI / ChatGPT / Sora
+||chatgpt.com^
+||openai.com^
+||oaistatic.com^
+||oaiusercontent.com^
+||sora.com^
+
+! Google Gemini, AI Studio, NotebookLM og Google Labs
+||gemini.google.com^
+||bard.google.com^
+||aistudio.google.com^
+||notebooklm.google.com^
+||labs.google^
+
+! Anthropic Claude
+||claude.ai^
+
+! Microsoft Copilot
+||copilot.microsoft.com^
+||copilot.cloud.microsoft^
+
+! Perplexity
+||perplexity.ai^
+||pplx.ai^
+||pplx.app^
+
+! Poe
+||poe.com^
+
+! Character.AI
+||character.ai^
+
+! Meta AI på web
+||meta.ai^
+
+! Mistral Vibe / tidligere Le Chat
+||chat.mistral.ai^
+
+! DeepSeek
+||chat.deepseek.com^
+||deepseek.com^
+
+! Grok på web
+||grok.com^
+||x.ai^
+
+! You.com
+||you.com^
+
+! Pi
+||pi.ai^
+||hey.pi.ai^
+
+! DuckDuckGo AI Chat
+||duck.ai^
+
+! Andre AI-chat- og søgetjenester
+||phind.com^
+||blackbox.ai^
+||openrouter.ai^
+||lmarena.ai^
+||writesonic.com^
+||chatsonic.com^
+||replika.com^
+
+! ============================================================
+! 2. VALGFRIT – billed-, video-, musik- og stemmegenerering
+! ============================================================
+
+||midjourney.com^
+||leonardo.ai^
+||ideogram.ai^
+||dreamstudio.ai^
+||stability.ai^
+||runwayml.com^
+||pika.art^
+||lumalabs.ai^
+||krea.ai^
+||clipdrop.co^
+||craiyon.com^
+||nightcafe.studio^
+||tensor.art^
+||seaart.ai^
+||civitai.com^
+||pixai.art^
+||getimg.ai^
+||openart.ai^
+||mage.space^
+||suno.com^
+||udio.com^
+||elevenlabs.io^
+||klingai.com^
+||hailuoai.video^
+||viggle.ai^
+
+! ============================================================
+! 3. VALGFRIT – AI til programmering og appbygning
+! Kan blokere legitime lærings- og programmeringssider.
+! ============================================================
+
+||v0.dev^
+||bolt.new^
+||lovable.dev^
+||cursor.com^
+||windsurf.com^
+||codeium.com^
+||tabnine.com^
+||devin.ai^
+||githubcopilot.com^
+
+! Streng blokering: Fjern ! foran reglerne nedenfor, hvis barnet
+! ikke skal bruge Hugging Face eller Replit overhovedet.
+! ||huggingface.co^
+! ||replit.com^
+
+! ============================================================
+! 4. MULIGE FREMTIDIGE/ALTERNATIVE ADGANGSDOMÆNER
+! ============================================================
+
+||chat.mistral.ai^
+||api.deepseek.com^
+||api.openai.com^
+||api.anthropic.com^
